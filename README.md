@@ -1,4 +1,18 @@
-Using market research, competitor analysis and Power BI to identify product opportunities and support business decisions.
+<a id="top"></a>
+
+# Canvarch | Market Intelligence, Competitive Analysis & Business Recommendations
+
+**How can an AI-powered system architecture platform stand out in a competitive market?**
+
+A business-focused data analysis project combining competitor research, pricing analysis, product positioning, prospect feedback and Power BI to identify potential market opportunities for Canvarch.
+
+**Role:** Data Analyst Intern  
+**Programme:** AfriMent Cohort 21  
+**Project Team:** Team Keystone  
+**Tools:** Power BI, DAX, Excel, Market Research, Competitive Analysis  
+**Deliverable:** Three-page interactive Power BI dashboard and business recommendations.
+
+
 
 <img width="520" height="299" alt="image" src="https://github.com/user-attachments/assets/9704a31f-f453-4a20-9fc7-e65f1d4388bd" />
 
@@ -14,19 +28,48 @@ Using market research, competitor analysis and Power BI to identify product oppo
 
 ---
 
+### Tools Used
+
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge&logo=powerbi&logoColor=white)
+
+---
+## Live Power BI Dashboard
+
+Explore the interactive dashboard to examine competitor pricing, product capabilities, competitive positioning, and prospect feedback.
+
+[**View the Live Power BI Dashboard**](https://app.fabric.microsoft.com/view?r=eyJrIjoiODQ4NGU2ZGQtZGNmMS00YTY2LTkxMjQtZTJjMmI4Yzk3NWUwIiwidCI6IjM3ZDc1MjFhLTUwNzktNDhhZi05MTMxLTRhYzJjYjZmMWUzYSIsImMiOjF9)
+
+The dashboard provides insights into:
+- Competitor pricing and market landscape
+- Product capabilities and AI features
+- Competitive gaps and positioning opportunities
+- Alignment between market research and early prospect feedback
+
+## Table of Contents
+
+1. [Executive Summary](#1-executive-summary)
+2. [Project at a Glance: Quantified Results](#2-project-at-a-glance-quantified-results)
+3. [The Business Problem](#3-the-business-problem)
+4. [My Role and Analytical Contribution](#4-my-role-and-analytical-contribution)
+5. [Research Methodology](#5-research-methodology)
+6. [Data Sources and Collection](#data-sources-and-collection)
+7. [Data Cleaning and Preparation](#5-data-cleaning-and-preparation)
+8. [Dashboard Overview and Key Findings](#6-dashboard-overview-and-key-findings)
+9. [Business Recommendations](#7-business-recommendations)
+10. [Analytical Judgement](#8-analytical-judgement-what-we-knew-and-what-we-did-not-know)
+11. [Collaboration and Working Across Teams](#9-collaboration-and-working-across-teams)
+12. [Challenges and Lessons Learned](#10-challenges-and-lessons-learned)
+13. [Project Deliverables](#11-project-deliverables)
+14. [Tools and Skills Demonstrated](#12-tools-and-skills-demonstrated)
+15. [Final Business Conclusion](#13-final-business-conclusion)
+16. [Project Context](#14-project-context)
+
+---
 
 
-# Canvarch | Market Intelligence, Competitive Analysis & Business Recommendations
 
-**How can an AI-powered system architecture platform stand out in a competitive market?**
-
-A business-focused data analysis project combining competitor research, pricing analysis, product positioning, prospect feedback and Power BI to identify potential market opportunities for Canvarch.
-
-**Role:** Data Analyst Intern  
-**Programme:** AfriMent Cohort 21  
-**Project Team:** Team Keystone  
-**Tools:** Power BI, DAX, Excel, Market Research, Competitive Analysis  
-**Deliverable:** Three-page interactive Power BI dashboard and business recommendations.
 
 ---
 
@@ -212,6 +255,92 @@ Each opportunity was assigned an alignment status:
 | Not Yet Validated | Available feedback did not establish the proposed customer need. |
 
 This created a connection between market research and early customer evidence.
+
+---
+
+## Data Sources and Collection
+
+The analysis used two main sources of project data:
+
+### 1. Competitor Research Data
+
+The competitor dataset was developed through secondary research into 10 competing products.
+
+Information was collected from competitor product documentation, official websites, feature descriptions and pricing pages.
+
+The research covered:
+
+- Product descriptions and core capabilities.
+- Competitor categories and target users.
+- Pricing details and pricing models.
+- Starting paid prices.
+- Free-plan availability.
+- AI architecture generation and AI modification.
+- Architecture canvas capabilities.
+- Collaboration features.
+- Documentation and templates.
+
+A separate **Competitor Evidence & Sources** worksheet was maintained to connect individual research claims with their supporting sources and URLs.
+
+This provided a reference for checking the information used in the competitor comparison.
+
+### 2. Prospect Outreach Data
+
+Prospect information and feedback were obtained from the project's outreach tracking process.
+
+The outreach information was used to compare potential customer needs with opportunities identified during competitor research.
+
+The analysis focused on feedback relating to:
+
+- Architecture review.
+- Complex-system visualisation.
+- Cross-team architecture communication.
+- AI-assisted architecture.
+- AI and platform architecture.
+- AI-assisted development.
+
+The prospect feedback was treated as early research evidence rather than conclusive proof of market demand.
+
+## 5. Data Cleaning and Preparation
+
+Before building the Power BI dashboard, I prepared the competitor research dataset to improve consistency and make the information suitable for comparison and visualisation.
+
+The documented preparation steps included:
+
+| Preparation activity | What was done | Why it mattered |
+|---|---|---|
+| Remove unnecessary columns | Removed columns that were not required for the analysis. | Kept the dataset focused on relevant information. |
+| Remove blank rows | Removed empty records. | Avoided unnecessary rows affecting analysis. |
+| Trim and clean text | Cleaned inconsistent spacing and text entries. | Improved consistency across competitor records. |
+| Standardise categories and values | Refined competitor classifications and feature descriptions. | Made comparisons more consistent. |
+| Apply appropriate text casing | Standardised text presentation where necessary. | Improved readability and consistency. |
+| Change data types | Assigned appropriate data types to fields. | Supported accurate calculations and reporting. |
+| Extract starting prices | Extracted starting paid prices from detailed pricing information. | Made competitor pricing comparable in the dashboard. |
+| Final validation | Reviewed the prepared dataset for consistency. | Reduced the risk of using inconsistent information in the report. |
+
+### Pricing Data Preparation
+
+Pricing information was initially captured as part of the wider competitor pricing research.
+
+I extracted the starting paid price into a separate numerical field so it could be used in Power BI calculations.
+
+For the tldraw commercial SDK licence, the annual price of $6,000 was represented as a monthly equivalent of $500 to align with the monthly pricing comparison.
+
+### Data Quality Considerations
+
+An important consideration was ensuring that feature classifications remained consistent.
+
+For example, a competitor with some AI functionality was not automatically classified as having full AI architecture generation.
+
+The feature comparison therefore retained three classifications:
+
+- Yes
+- Partial
+- No
+
+This helped preserve the distinction between full feature support and limited functionality.
+
+The cleaned dataset was then used for the competitor comparison, pricing analysis and Power BI dashboard development.
 
 ---
 
@@ -583,3 +712,6 @@ This project was completed as part of the **AfriMent Cohort 21 Data Analysis Int
 The analysis and recommendations represent the findings available during the project period. They should be interpreted as market research and early prospect validation, not as proof of product-market fit or realised commercial impact.
 
 **Project focus:** Market intelligence, competitive analysis, product positioning and evidence-based business recommendations.
+
+
+[Back to Top](#top)
